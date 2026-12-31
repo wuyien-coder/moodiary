@@ -87,6 +87,9 @@ void main(List<String> args) async {
         // warnings the same way (add_definitions(-w)). Without this every
         // build prints pages of deprecation notices from limonp.
         if (input.config.code.targetOS == OS.windows) '/w' else '-w',
+        // Vendored headers contain UTF-8 accented pinyin literals and Chinese
+        // comments; MSVC otherwise reads them as the system ANSI code page.
+        if (input.config.code.targetOS == OS.windows) '/utf-8',
         // Turn an unresolved symbol into a link error instead of a dlopen
         // failure at startup. This is what would have caught the missing libm
         // above at build time.
