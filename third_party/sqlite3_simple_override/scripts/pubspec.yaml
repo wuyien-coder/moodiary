@@ -1,0 +1,5 @@
+name: simple_scripts
+description: "sqlite3_simple 发布辅助脚本"
+publish_to: none
+environment:
+  sdk: ^3.10.0

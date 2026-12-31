@@ -89,4 +89,9 @@ dev_dependencies:
   mui: 0.0.1
   sqlite3_vec: 0.1.3
 
+# Windows pub fails to parse the git dependency's pubspec; keep a local pinned copy.
+dependency_overrides:
+  sqlite3_simple:
+    path: third_party/sqlite3_simple_override
+
 

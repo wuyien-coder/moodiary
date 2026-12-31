@@ -1,0 +1,8 @@
+* text=auto
+
+# Vendored native sources and embedded data must keep their exact bytes: the
+# pinyin table and the compressed dictionaries are compiled into the library,
+# so a CRLF checkout on Windows would change what ships.
+src/data/** -text
+src/simple/** text eol=lf
+src/cppjieba/** text eol=lf

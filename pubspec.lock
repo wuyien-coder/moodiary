@@ -2051,13 +2051,11 @@ packages:
     source: hosted
     version: "3.9.2"
   sqlite3_simple:
-    dependency: transitive
+    dependency: "direct overridden"
     description:
-      path: "."
-      ref: d5c88ba6895feeb5499cb6ee3caf51eaf32b4709
-      resolved-ref: d5c88ba6895feeb5499cb6ee3caf51eaf32b4709
-      url: "https://github.com/ZhuJHua/sqlite3_simple.git"
-    source: git
+      path: "third_party/sqlite3_simple_override"
+      relative: true
+    source: path
     version: "3.0.0"
   sqlite3_vec:
     dependency: "direct dev"
